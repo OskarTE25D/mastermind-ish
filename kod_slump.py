@@ -1,8 +1,9 @@
 import random
-
-def slumpis(): #funktion
+#funktion-------------------------------------------------------------------------------------------------------------------------
+def slumpis(): 
     debug_mode=False
     kod = ""
+    #gradval----------------------------------------------------------------------------------------
     while True:
         grad = "".join(input("Välj en svårighetsgrad! ('lätt(1)'/'svår(2)') --> ").lower().split()) #frågar om man vill spela lätta eller svåra versionen
         if grad in ["lätt", "1", "l"]:
@@ -15,7 +16,7 @@ def slumpis(): #funktion
             for i in range(4):
                 kod += str(random.randint(1,6))
             break
-        elif grad == "debugmode":
+        elif grad == "debugmode": #ett mode som visar en koden, vi använde detta bara för att testa saker när vi jobbade.
             print("Debug mode aktiverat")
             debug_mode = True
         else:
@@ -23,5 +24,6 @@ def slumpis(): #funktion
     if debug_mode == True:
         print(f"(Debug mode): koden är {kod}")
     print("")
-    
-    return kod #returnerar både koden och svårighetsgraden för att veta vilken av de 2 funktionerna/filerna vi har som ska anropas
+    #gradval slut-----------------------------------------------------------------------------------
+    return kod 
+#funktion slut, returnerar både koden och svårighetsgraden för att veta vilken av de 2 funktionerna/filerna vi har som ska anropas
