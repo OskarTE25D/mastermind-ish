@@ -1,3 +1,5 @@
+import time
+
 def introduktion():
     print('''
     Datorn kommer att slumpa fram en kod på fyra siffror mellan 1 och 6.
@@ -66,4 +68,8 @@ Drag #   Drag           Feedback
 )
 '''    
 
-   
+def gamestart():
+    for char in "GAME START":
+        print(char, end='')
+        time.sleep(0.1)
+    print("\n")
