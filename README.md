@@ -16,5 +16,5 @@ Lektion 3 (2026-11-25):
 
 Lektion 4 (2026-11-26):
     Formaterade print satsen för scoreboard fuktionen.
-    skrev klart större delen av main
+    skrev klart större delen av main    
     Fixade lite inmatningssäkerhet.

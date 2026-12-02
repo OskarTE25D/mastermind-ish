@@ -9,7 +9,7 @@ def introduktion():
 
     Exempel: om den slumpade koden är 2315
     och du gissar 3165
-    så blir responsen  ✓☐☐
+    så blir responsen  ✓ ☐ ☐
 
     Du får välja mellan två svårighetsnivåer:
     Lättare nivå: Alla siffror är garanterat olika

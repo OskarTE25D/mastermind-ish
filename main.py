@@ -35,6 +35,14 @@ while play == True:
                 print("Fucking sämst")
                 print(f"Rätt kod var: {kod}")
     #fråga om man vill köra igen
-        if input("Vill du spela igen? (j/n): ").strip().lower() != "j":
-                print('buuuu')
-                play = False
+        while True:
+                omspel = input("Vill du spela igen? (j/n): ").strip().lower()
+                if omspel in ["j","ja"]:
+                        break
+                elif omspel in ["n","nej"]:
+                       play = False
+                       break
+                else:
+                       print("Ogiltig inmatning, försök igen")
+
+                       
