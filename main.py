@@ -1,7 +1,7 @@
 #pre_game_things---------------------------
-from intro import introduktion
-from intro import scoreboard
-from intro import gamestart
+from tryckeriet import introduktion
+from tryckeriet import scoreboard
+from tryckeriet import gamestart
 from kod_slump import slumpis
 from gissning import gissning_svår
 spelar = True
