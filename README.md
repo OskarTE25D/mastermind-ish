@@ -1,5 +1,4 @@
 # SKOLPROJEKT: Uppgift 3
-<hr>
 
 ## Lektion 1 (2026-11-18):
 * Vi började med att skriva kommentarer i "main" filen så att vi fick en ram på vad vi ska göra.
