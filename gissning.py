@@ -4,9 +4,14 @@ def gissning_svår(kod): #funktion för den svåra nivån på mastermind
     while True: #while-loop för inmatningssäkerhet
         gissning = "".join(input("Ange gissning som följd av fyra siffror --> ").split()) #input och tar bort mellanslag
         if gissning.isdigit() == False or len(gissning) != 4: #inmatningssäkerhet
-            print("Ogiltig inmatning, försök igen")
-        else:    
-            break
+            print("Ogiltig inmatning, gör om")
+        else:  
+            for num in gissning:
+                if num not in ["1", "2", "3", "4", "5", "6"]:
+                    print("Ogiltig inmatning, gör om.")
+                    break
+            else:   
+                break
     
     gissning_lista1 = list(gissning) #sifferlista för "✓"
     gissning_lista2 = gissning_lista1.copy() #lista för att kolla ifall siffran i gissning redan gett en checkmark
