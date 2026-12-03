@@ -4,12 +4,12 @@ from intro import scoreboard
 from intro import gamestart
 from kod_slump import slumpis
 from gissning import gissning_svår
-play = True
+spelar = True
 introduktion()     #print intro via funktion
 #pre_game_things slut------------------------
 
 #Spel_loop----------------------------------------------------------------------------------------------
-while play == True:
+while spelar == True:
 
         #Spel_Variabler-----------------------------------------------------------------------
         gissning_lista = ["", "", "", "", "", "", "", "", "", "", "", ""]
@@ -37,12 +37,12 @@ while play == True:
 
         #retry---------------------------------------------------------------------
         while True:
-                omspel_svar = input("Vill du spela igen? (j/n): ").strip().lower()
-                if omspel_svar in ["j", "ja"]:
+                spela_igen = input("Vill du spela igen? (j/n) --> ").strip().lower()
+                if spela_igen in ["j", "ja"]:
                         break
-                elif omspel_svar in ["n", "nej"]:
-                       play = False
-                       print("programmet avslutas.")
+                elif spela_igen in ["n", "nej"]:
+                       spelar = False
+                       print("Programmet avslutas.")
                        break
                 else:
                        print("Ogiltig inmatning, försök igen")
