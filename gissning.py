@@ -1,14 +1,14 @@
-def gissning_svår(kod): #funktion för den svåra nivån på mastermind
+def spela(kod): #funktion för den svåra nivån på mastermind
     feedback = "" #variabel som visar vad som var rätt/fel plats
     
     while True: #while-loop för inmatningssäkerhet
-        gissning = "".join(input("Ange gissning som följd av fyra siffror --> ").split()) #input och tar bort mellanslag
+        gissning = "".join(input("Ange gissning som följd av fyra siffror mellan 1 och 6 --> ").split()) #input och tar bort mellanslag
         if gissning.isdigit() == False or len(gissning) != 4: #inmatningssäkerhet
-            print("Ogiltig inmatning, gör om")
+            print("Ogiltig inmatning, försök igen")
         else:  
             for num in gissning:
                 if num not in ["1", "2", "3", "4", "5", "6"]:
-                    print("Ogiltig inmatning, gör om.")
+                    print("Ogiltig inmatning, försök igen.")
                     break
             else:   
                 break
