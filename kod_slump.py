@@ -19,7 +19,7 @@ def slumpis():
             print("Debug mode aktiverat")
             debug_mode = True
         else:
-            print("Ogiltig inmatning, gör om")
+            print("Ogiltig inmatning, försök igen")
     if debug_mode == True:
         print(f"(Debug mode): koden är {kod}")
     print("")

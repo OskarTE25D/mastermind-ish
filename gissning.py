@@ -3,11 +3,9 @@ def gissning_svår(kod): #funktion för den svåra nivån på mastermind
     
     while True: #while-loop för inmatningssäkerhet
         gissning = "".join(input("Ange gissning som följd av fyra siffror --> ").split()) #input och tar bort mellanslag
-        if gissning.isdigit() == False: #inmatningssäkerhet
-            print("Gissa fyra SIFFROR!")
-        elif len(gissning) != 4: #inmatningssäkerhet
-            print("Gissa FYRA siffror!")
-        else:
+        if gissning.isdigit() == False or len(gissning) != 4: #inmatningssäkerhet
+            print("Ogiltig inmatning, försök igen")
+        else:    
             break
     
     gissning_lista1 = list(gissning) #sifferlista för "✓"
